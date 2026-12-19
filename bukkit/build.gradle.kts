@@ -16,6 +16,7 @@ dependencies {
     implementation(project(":api"))
     compileOnly("net.momirealms:craft-engine-bukkit:26.9")
     compileOnly("io.papermc.paper:paper-api:${rootProject.property("paper_version")}.build.+")
+    implementation("io.netty:netty-all:${rootProject.property("netty_version")}")
 }
 
 paper {

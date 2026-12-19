@@ -1,13 +1,10 @@
-package net.chiiblock.customcosmetics.listener;
+package net.chiiblock.customcosmetics.bukkit.listener;
 
 import org.bukkit.entity.Entity;
 import org.bukkit.entity.Pig;
-import org.bukkit.entity.Player;
-import org.bukkit.event.Event;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.entity.EntityRemoveEvent;
-import org.bukkit.event.player.PlayerMoveEvent;
 
 
 public class ExampleListener implements Listener {
